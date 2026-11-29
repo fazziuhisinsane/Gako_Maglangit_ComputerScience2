@@ -53,4 +53,4 @@ The main program flowchart was created using Flowgorithm to represent the progra
 - GitHub
 
 ## Project Repository
-GitHub Repository: [Insert your repository link here]
+GitHub Repository: https://github.com/fazziuhisinsane/Gako_Maglangit_ComputerScience2
