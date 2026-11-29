@@ -1,22 +1,56 @@
-# Project_Template_ComputerScience2
+# GradeScope — Student Academic Performance Analyzer
 
-# 📊 Data Insights Dashboard Project
+## Project Description
+GradeScope is a Python-based student academic performance analyzer that uses JSON data to calculate, organize, and evaluate students' academic performance. It helps users search for student records, calculate General Weighted Averages (GWA), rank students, screen for honors, analyze subjects, and compare sections.
 
-This repository serves as a STARTER TEMPLATE for the Yearlong Programming Project.
+## Problem Statement
+Checking, organizing, and analyzing the academic performance of multiple students can be time-consuming when done manually. GradeScope aims to simplify this process by automating grade calculations and organizing academic information through a menu-driven Python program.
 
-## 📂 Repository Structure
-- `/data` → Contains sample JSON datasets you can choose from.
-- `/docs` → Place your project proposal and related documentation here.
-- `README.md` → Basic introduction to your project.
+## Objectives
+1. To automate the calculation of students' General Weighted Averages (GWA).
+2. To organize and analyze student performance based on grades, subjects, and sections.
+3. To provide an efficient way to search, rank, and identify students who qualify for honors.
 
-## Instructions:
-1. Choose a dataset from the `/data` folder (e.g., students.json, sales.json, movies.json, etc.).
-2. Write your Project Proposal using the provided template (`/docs/proposal_template.md`).
-3. Update this `README.md` to describe your project idea.
-4. Commit and push your changes to GitHub.
+## Features
+1. **Student Search** – Search for students using their student ID or name.
+2. **GWA Calculator** – Calculate the average grade of a student's subjects.
+3. **Academic Ranking** – Rank students based on their GWA.
+4. **Honors Screening** – Identify students with a GWA of 1.50 or better.
+5. **Subject Analyzer** – Calculate subject averages and identify the best-performing and lowest-performing subjects.
+6. **Section Analyzer** – Compare sections based on their average GWA.
 
-##  Getting Started
-- Fork or clone this repository.
-- Open the datasets in the `/data` folder to explore the contents.
-- Follow the proposal template to draft your plan.
+## Inputs
+- Student ID or name
+- Menu choice
+- Student grades stored in `data/students.json`
 
+## Outputs
+- Student information
+- Individual GWA
+- Academic rankings
+- List of honors-qualified students
+- Subject averages and subject performance analysis
+- Section averages and best-performing section
+- Error messages for invalid inputs
+
+## Data Source
+The program uses the JSON dataset `data/students.json`, which contains student records, sections, and grades for different subjects.
+
+## Logic and Algorithm
+GradeScope loads student records from a JSON file and displays a menu of available functions. The user selects an option, and the program performs the corresponding operation. After completing the operation, the program returns to the main menu until the user chooses to exit.
+
+## Pseudocode
+The detailed pseudocode is available in `docs/pseudocode.md`.
+
+## Flowchart
+The main program flowchart was created using Flowgorithm to represent the program's menu, decisions, functions, and exit process.
+
+## Programming Language and Tools
+- Python
+- JSON
+- Visual Studio Code
+- Flowgorithm
+- GitHub
+
+## Project Repository
+GitHub Repository: [Insert your repository link here]
